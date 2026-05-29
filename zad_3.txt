@@ -1,0 +1,21 @@
+    1  clear
+    2  history
+    3  clear
+    4  sudo groupadd devteam
+    5  getent group devteam
+    6  mkdir project
+    7  ls
+    8  sudo usermod -aG devteam korisnik1
+    9  sudo useradd -m -s /bin/bash korisnik1
+   10  sudo useradd -m -s /bin/bash korisnik2
+   11  sudo useradd -m -s /bin/bash korisnik3
+   12  sudo usermod -aG devteam korisnik1
+   13  sudo usermod -aG devteam korisnik2
+   14  sudo usermod -aG devteam korisnik3
+   15  getent group devteam
+   16  ls
+   17  sudo chgrp devteam ~/project
+   18  ls -la
+   19  chmod 775 ~/project
+   20  ls -la
+   21  history > zad_3.txt

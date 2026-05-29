@@ -1,0 +1,7 @@
+rwxr-xr-xr	-->  Vlasnik moze citat, pisa i izvrsavat, grupa moze citat i izvrsavat a korisnici mogu citat i izvrsavat
+rw-r--r--	--> Vlasnik moze citat i pisat, grupa moze citat, ostali korisnici mogu citat
+rwx------	--> Vlasnik moze citat, pisat i izvrsavat, grupa i ostali korisnici nsita
+rw-rw-r--	--> Vlasnik moze citat i pisat, grupa moze citat i pisat, ostali mogu citat
+rwxrwxrwx	--> Vlasnik, grupa i korisnici imaju sve dozvole
+r--r--r--	--> Vlasnik, grupa i korisnici mogu samo citat
+rw-------	--> Vlasnik moze citat i pisat , ostali nemaju dozvole

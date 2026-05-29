@@ -1,0 +1,54 @@
+    1  clear
+    2  history
+    3  python3 --version
+    4  ls
+    5  pwd
+    6  mkdir python3
+    7  ls
+    8  cd python3
+    9  touch hello.py
+   10  micro hello.py
+   11  sudo apt instal micro
+   12  sudo apt install micro
+   13  ls
+   14  micro hello.py
+   15  python3 hello.py &
+   16  kill 7004
+   17  python3 hello.py &
+   18  killall python3
+   19  python3 hello.py &
+   20  pkill python3
+   21  cd ..
+   22  mkdir old_dir new_dir
+   23  ls
+   24  cd old_dir
+   25  touch dat1.txt dat2.txt dat3.txt dat4.txt dat5.txt
+   26  ls
+   27  cd ..
+   28  touch skripta_premjestanje.sh
+   29  micro skripta_premjestanje.sh
+   30  ./skripta_premjestanje.sh
+   31  chmod +x skripta_premjestanje.sh
+   32  ./skripta_premjestanje.sh
+   33  micro skripta_premjestanje.sh
+   34  ./skripta_premjestanje.sh
+   35  ls old_dir
+   36  ls /old_dir
+   37  ls
+   38  ls ~/old_dir/
+   39  ls ~/old_dir
+   40  ls ~/new_dir
+   41  micro skripta_premjestanje.sh
+   42  ./skripta_premjestanje.sh
+   43  micro skripta_premjestanje.sh
+   44  nice -n 10 ./skripta_premjestanje.sh &
+   45  micro skripta_premjestanje.sh
+   46  nice -n 10 ./skripta_premjestanje.sh &
+   47  nice -n -10 ./skripta_premjestanje.sh &
+   48  sudo nice -n -10 ./skripta_premjestanje.sh &
+   49  micro skripta_premjestanje.sh
+   50  ls old_dir
+   51  micro skripta_premjestanje.sh
+   52  nice -n 10 ./skripta_premjestanje.sh
+   53  ls
+   54  history > ~/zad_1-2.txt

@@ -1,0 +1,16 @@
+    1  clear
+    2  ls
+    3  touch skripta_dozvole.sh
+    4  micro skripta_dozvole.sh
+    5  chmod +x skripta_dozvole.sh
+    6  ./skripta_dozvole.sh
+    7  micro skripta_dozvole.sh
+    8  ./skripta_dozvole.sh
+    9  micro skripta_dozvole.sh
+   10  ls
+   11  touch test.txt
+   12  ./skripta_dozvole.sh rwxr-xr-- ~/test.txt
+   13  ls -la
+   14  ls -la ~/tet.txt
+   15  ls -la ~/test.txt
+   16  history > zad_5.txt
