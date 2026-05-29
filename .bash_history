@@ -25,3 +25,4 @@ echo ~
 clear
 exit
 htop
+exit
